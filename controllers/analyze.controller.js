@@ -3,6 +3,8 @@ const { analyzePythonFile } = require("../services/treeBuilder.service");
 const buildTree = require("../services/buildTree.service");
 
 exports.analyzeRepo = async (req, res) => {
+
+  console.log(req.body);
   try {
     const { repoUrl } = req.body;
 
